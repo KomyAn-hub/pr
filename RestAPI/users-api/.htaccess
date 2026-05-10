@@ -1,0 +1,10 @@
+Options -Indexes
+
+RewriteEngine On
+
+# Якщо запитується реальний файл або директорія — не перенаправляємо
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Усі інші запити направляємо до index.php
+RewriteRule ^(.*)$ index.php [QSA,L]

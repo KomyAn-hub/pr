@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Марк Цукерберг",
+    "email": "mark@example.com"
+  },
+  {
+    "id": 2,
+    "name": "Цюця Пуця",
+    "email": "chycha@example.com"
+  },
+  {
+    "id": 3,
+    "name": "Іванна Бойко",
+    "email": "ivanna@example.com"
+  }
+]
